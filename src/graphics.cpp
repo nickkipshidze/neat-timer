@@ -77,7 +77,7 @@ void Button::update(SDL_Renderer *renderer, SDL_Event event) {
             this->hover = true;
             this->background.recolor(this->color_hover);
             SDL_SetCursor(this->cursor_pointer);
-        } else {
+        } else if (this->hover == true){
             this->hover = false;
             this->background.recolor(this->color_inactive);
             SDL_SetCursor(this->cursor_default);
