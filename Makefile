@@ -11,5 +11,8 @@ $(TARGET): $(SRC)
 	mkdir -p ./build/
 	$(CXX) $(CXXFLAGS) $(SRC) -o ./build/$(TARGET) $(LDLIBS)
 
+run: $(TARGET)
+	./build/$(TARGET)
+
 clean:
 	rm ./build/*
